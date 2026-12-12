@@ -1,0 +1,38 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "BSControl.ico"
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404b0"
+    BEGIN
+      VALUE "FileDescription", "BS Control · SteamVR 基站助手\0"
+      VALUE "FileVersion", "1.0.0\0"
+      VALUE "ProductName", "BS Control\0"
+      VALUE "ProductVersion", "1.0.0\0"
+      VALUE "OriginalFilename", "BSControl.exe\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END
+101 DIALOGEX 0,0,242,144
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "基站设置"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "",110,12,8,218,22
+    LTEXT "显示名称（留空使用蓝牙名称）",111,12,31,218,12
+    EDITTEXT 112,12,45,218,17,ES_AUTOHSCROLL
+    LTEXT "1.0 基站背面的 8 位 ID（可选，用于快速休眠）",113,12,71,224,12
+    EDITTEXT 114,12,85,218,17,ES_UPPERCASE | ES_AUTOHSCROLL
+    DEFPUSHBUTTON "保存",IDOK,103,115,60,19
+    PUSHBUTTON "取消",IDCANCEL,170,115,60,19
+END

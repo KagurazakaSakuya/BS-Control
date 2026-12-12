@@ -1,0 +1,10 @@
+/bin/
+/.vs/
+*.obj
+*.res
+*.pdb
+*.exe
+*.zip
+settings.txt
+settings.tmp
+*_local.cpp
